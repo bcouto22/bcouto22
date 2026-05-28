@@ -1,16 +1,13 @@
-## Hi there 👋
+# Olá, eu sou o bcouto22! 👋
 
-<!--
-**bcouto22/bcouto22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bem-vindo ao meu espaço de estudos. Sou um entusiasta e estatístico amador, apaixonado por grandes histórias, probabilidade e pelo Cruzeiro Esporte Clube. 🦊📊
 
-Here are some ideas to get you started:
+## 🗺️ Meu Roteiro de Estudos (2026)
+- [ ] Fase 1: Alfabetização de Dados e Intuição (Lendo: Superfreakonomics)
+- [ ] Fase 2: Estatística Descritiva com Excel/Google Sheets
+- [ ] Fase 3: Estatística Inferencial e softwares visuais (Jamovi/JASP)
+- [ ] Fase 4: Programação voltada para dados (Linguagem R)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚽ Projetos em Andamento
+- Análise de dados e scouts do Cruzeiro utilizando dados do FBref.
+- Obviamente, tudo pode mudar! 😁
